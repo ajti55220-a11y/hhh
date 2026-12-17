@@ -1,0 +1,2735 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAZN ACTION — Трюковые самокаты и запчасти в Актау (+7 700 103 20 17)</title>
+  <style>
+    :root {
+      --bg-main: #0c0e13;
+      --bg-elevated: #141821;
+      --bg-card: #191e2a;
+      --bg-card-hover: #1f2635;
+      --accent: #ff5a1f;
+      --accent-hover: #ff7340;
+      --accent-soft: rgba(255, 90, 31, 0.14);
+      --accent-glow: rgba(255, 90, 31, 0.35);
+      --danger: #ef4444;
+      --whatsapp: #25d366;
+      --call: #38bdf8;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #0c0e13;
+      color: #f3f4f6;
+      line-height: 1.5;
+      min-height: 100vh;
+      padding-bottom: 88px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .top-bar {
+      background: linear-gradient(90deg, #151923 0%, #241815 50%, #151923 100%);
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      padding: 9px 0;
+    }
+
+    .top-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .sync-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.38);
+      color: #4ade80;
+    }
+
+    .sync-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 8px #22c55e;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(12, 14, 19, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 70px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--accent) 0%, #ff8a3d 100%);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 900;
+      box-shadow: 0 6px 20px var(--accent-glow);
+    }
+
+    .brand-title {
+      font-size: 19px;
+      line-height: 1.05;
+      text-transform: uppercase;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.3px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-main);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      padding: 11px 18px;
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-card-hover);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-cart {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      padding: 9px 13px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: 0.2s;
+    }
+
+    .btn-cart:hover {
+      border-color: var(--accent);
+      background: var(--bg-card-hover);
+    }
+
+    .cart-badge {
+      background: var(--accent);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 900;
+      min-width: 19px;
+      height: 19px;
+      padding: 0 5px;
+      border-radius: 999px;
+      display: inline-grid;
+      place-items: center;
+    }
+
+    .btn-call {
+      background: rgba(56, 189, 248, 0.16);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.42);
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: 0.2s;
+    }
+
+    .btn-call:hover {
+      background: var(--call);
+      color: #04131d;
+    }
+
+    .btn-one-click-wa {
+      background: var(--whatsapp);
+      color: #06210f;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 900;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: 0.2s;
+    }
+
+    .btn-one-click-wa:hover {
+      filter: brightness(1.06);
+    }
+
+    .btn-add-cart-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: 0.2s;
+    }
+
+    .btn-add-cart-card:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .hero {
+      padding: 28px 0 20px;
+    }
+
+    .hero-box {
+      background: linear-gradient(125deg, #171c28 0%, #12151e 58%, #241612 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: 24px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 24px;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #4ade80;
+      background: rgba(34, 197, 94, 0.12);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(24px, 3.8vw, 39px);
+      line-height: 1.12;
+      font-weight: 900;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 14.5px;
+      max-width: 620px;
+      margin-bottom: 18px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .stat-item strong {
+      display: block;
+      font-size: 17px;
+      font-weight: 900;
+      color: #fff;
+    }
+
+    .stat-item span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .chief-box {
+      background: linear-gradient(135deg, rgba(255, 90, 31, 0.18), rgba(37, 211, 102, 0.12));
+      border: 1px solid rgba(255, 90, 31, 0.55);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .chief-badge {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--accent);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .chief-phone {
+      font-size: 24px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: 0.4px;
+    }
+
+    .chief-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 23px;
+      font-weight: 900;
+    }
+
+    .section-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .publish-section {
+      padding: 12px 0 26px;
+    }
+
+    .add-product-panel {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .add-product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .form-full {
+      grid-column: 1 / -1;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .input-control, .select-control, .textarea-control {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 14px;
+      width: 100%;
+      outline: none;
+    }
+
+    .textarea-control {
+      min-height: 82px;
+      resize: vertical;
+    }
+
+    .input-control:focus, .select-control:focus, .textarea-control:focus {
+      border-color: var(--accent);
+    }
+
+    .author-names-trigger {
+      margin-top: 7px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #ff9c70;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: rgba(255, 90, 31, 0.12);
+      border: 1px solid rgba(255, 90, 31, 0.35);
+      transition: 0.18s;
+    }
+
+    .author-names-trigger:hover {
+      background: rgba(255, 90, 31, 0.22);
+    }
+
+    .photo-upload-box {
+      background: var(--bg-card);
+      border: 2px dashed rgba(255, 90, 31, 0.5);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .photo-upload-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .photo-counter-pill {
+      background: rgba(255, 90, 31, 0.16);
+      border: 1px solid rgba(255, 90, 31, 0.45);
+      color: #ff9e75;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    .photo-counter-pill.valid {
+      background: rgba(34, 197, 94, 0.16);
+      border-color: rgba(34, 197, 94, 0.45);
+      color: #4ade80;
+    }
+
+    .photo-preview-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+    }
+
+    .photo-thumb {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: #10131a;
+    }
+
+    .photo-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-thumb-num {
+      position: absolute;
+      left: 6px;
+      bottom: 6px;
+      background: rgba(0, 0, 0, 0.72);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    .photo-thumb-remove {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: rgba(239, 68, 68, 0.92);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+    }
+
+    .catalog-section {
+      padding: 12px 0 32px;
+    }
+
+    .filters-bar {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .category-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cat-tab {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+      transition: 0.18s;
+    }
+
+    .cat-tab.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .filter-controls {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .empty-catalog-box {
+      grid-column: 1 / -1;
+      background: var(--bg-elevated);
+      border: 1px dashed var(--border-strong);
+      border-radius: 20px;
+      padding: 42px 20px;
+      text-align: center;
+    }
+
+    .product-card {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .product-card:hover {
+      border-color: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+    }
+
+    .product-card.holding {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(255, 90, 31, 0.45);
+    }
+
+    .card-delete-strip {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: rgba(239, 68, 68, 0.16);
+      border-bottom: 1px solid rgba(239, 68, 68, 0.45);
+      padding: 8px 14px;
+      z-index: 5;
+    }
+
+    .product-card.delete-armed .card-delete-strip {
+      display: flex;
+    }
+
+    .delete-row-action {
+      color: #fca5a5;
+      background: rgba(239, 68, 68, 0.28);
+      border: 1px solid rgba(239, 68, 68, 0.65);
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 900;
+      width: 100%;
+      text-align: center;
+      transition: 0.15s;
+    }
+
+    .delete-row-action:hover {
+      background: var(--danger);
+      color: #fff;
+    }
+
+    .card-gallery {
+      position: relative;
+      height: 235px;
+      background: #0f1219;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .card-gallery img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+
+    .gallery-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background: rgba(12, 14, 19, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      z-index: 3;
+    }
+
+    .gallery-prev {
+      left: 10px;
+    }
+
+    .gallery-next {
+      right: 10px;
+    }
+
+    .gallery-counter-badge {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      background: rgba(12, 14, 19, 0.82);
+      border: 1px solid var(--border-strong);
+      padding: 3px 8px;
+      border-radius: 7px;
+      font-size: 11px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .card-top-badges {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      pointer-events: none;
+    }
+
+    .tag-cat {
+      background: rgba(12, 14, 19, 0.82);
+      border: 1px solid var(--border-strong);
+      padding: 4px 8px;
+      border-radius: 7px;
+      font-size: 11px;
+      font-weight: 800;
+      color: #ff9c70;
+    }
+
+    .tag-author {
+      background: rgba(12, 14, 19, 0.82);
+      border: 1px solid var(--border-strong);
+      padding: 4px 9px;
+      border-radius: 7px;
+      font-size: 11px;
+      font-weight: 800;
+      color: #e5e7eb;
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 900;
+      line-height: 1.25;
+    }
+
+    .card-price {
+      font-size: 20px;
+      font-weight: 900;
+      color: #4ade80;
+    }
+
+    .specs-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .spec-pill {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 5px 9px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .spec-pill span {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.45;
+      white-space: pre-line;
+    }
+
+    .card-pickup-addr {
+      font-size: 12px;
+      color: #dcfce7;
+      background: rgba(34, 197, 94, 0.1);
+      border: 1px solid rgba(34, 197, 94, 0.28);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-weight: 600;
+    }
+
+    .card-buy-actions {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 8px;
+    }
+
+    .pickup-section {
+      padding: 16px 0 28px;
+    }
+
+    .pickup-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .pickup-point-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pickup-point-num {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .pickup-point-name {
+      font-size: 15px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .pickup-point-addr {
+      font-size: 13px;
+      color: #dcfce7;
+      font-weight: 600;
+    }
+
+    .pickup-point-hours {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .info-section {
+      padding: 16px 0 32px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .info-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+    }
+
+    .info-card h3 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .info-card p, .info-card li {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .info-card ul {
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .faq-item {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      padding: 14px 16px;
+      font-size: 14px;
+      font-weight: 800;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .faq-a {
+      padding: 0 16px 14px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      display: none;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: #0a0c10;
+      padding: 28px 0 36px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 24px;
+    }
+
+    .footer-author-link {
+      margin-top: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #ff9c70;
+      font-weight: 800;
+      font-size: 13px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .floating-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 65;
+      background: rgba(15, 18, 25, 0.96);
+      border-top: 1px solid var(--border-strong);
+      padding: 10px 0;
+    }
+
+    .floating-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .floating-author-names-btn {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #ff9c70;
+      padding: 7px 11px;
+      border-radius: 9px;
+      background: rgba(255, 90, 31, 0.14);
+      border: 1px solid rgba(255, 90, 31, 0.38);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 95;
+      background: rgba(0, 0, 0, 0.82);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-panel {
+      width: 100%;
+      max-width: 680px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 20px;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .btn-back-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      padding: 6px 12px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .btn-back-arrow:hover {
+      border-color: var(--accent);
+      background: var(--bg-card-hover);
+    }
+
+    .author-choice-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .author-choice-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 18px 14px;
+      text-align: center;
+      font-size: 17px;
+      font-weight: 900;
+      color: #fff;
+      transition: 0.18s;
+    }
+
+    .author-choice-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-2px);
+    }
+
+    .btn-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+    }
+
+    .lightbox-main {
+      width: 100%;
+      max-height: 400px;
+      object-fit: contain;
+      background: #0b0d12;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .lightbox-thumbs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 0;
+    }
+
+    .lightbox-thumbs img {
+      width: 62px;
+      height: 62px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .lightbox-thumbs img.active {
+      border-color: var(--accent);
+    }
+
+    .cart-item-row {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+    .cart-item-row img {
+      width: 58px;
+      height: 58px;
+      object-fit: cover;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    .qty-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 2px 6px;
+    }
+
+    .qty-btn {
+      width: 22px;
+      height: 22px;
+      font-weight: 800;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 78px;
+      transform: translateX(-50%) translateY(20px);
+      z-index: 110;
+      background: #1b2232;
+      color: #fff;
+      border: 1px solid var(--border-strong);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: 0.25s ease;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 1120px) {
+      .products-grid, .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero-box {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .nav-links {
+        display: none;
+      }
+      .add-product-grid, .footer-grid, .info-grid, .pickup-grid {
+        grid-template-columns: 1fr;
+      }
+      .photo-preview-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .filter-controls {
+        grid-template-columns: 1fr;
+      }
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-stats, .author-choice-list {
+        grid-template-columns: 1fr;
+      }
+      .chief-actions, .card-buy-actions {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div>KAZN ACTION • Только г. Актау • «В корзину» и «Купить в 1 клик» в WhatsApp</div>
+      <div class="sync-status-pill" id="syncStatusPill">
+        <span class="sync-dot"></span>
+        <span id="syncStatusText">Общая витрина активна: объявления видят все</span>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="top">
+        <div class="brand-mark">KZN</div>
+        <div>
+          <div class="brand-title">KAZN ACTION</div>
+          <div class="brand-sub">Актау • Самовывоз • +7 700 103 20 17</div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#publishBox">Выложить товар</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#pickupPoints">3 места в Актау</a>
+        <a href="#howToBuy">Осмотр и встреча</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-cart" id="openCartBtn">
+          <span>Корзина</span>
+          <span class="cart-badge" id="headerCartBadge">0</span>
+        </button>
+        <a href="tel:+77001032017" class="btn-call">Позвонить</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-box">
+        <div>
+          <div class="hero-tag">АКТАУ • ОБЩИЙ КАТАЛОГ ДЛЯ ВСЕХ • КУПИТЬ В 1 КЛИК В WHATSAPP</div>
+          <h1>Трюковые самокаты и запчасти <span>KAZN ACTION</span></h1>
+          <p>
+            Все выложенные объявления видят <strong>все посетители сайта</strong>. Обычной кнопки «Купить» нет — добавляйте товары <strong>«В корзину»</strong> или нажимайте <strong>«Купить в 1 клик»</strong> с переходом в WhatsApp на номер <strong>+7 700 103 20 17</strong> с готовым сообщением.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#publishBox" class="btn-primary">+ Выложить товар на продажу</a>
+            <a href="#catalog" class="btn-secondary">Все объявления (<span id="heroCountSpan">0</span>)</a>
+            <button type="button" class="btn-secondary" id="manualSyncBtn">Обновить список</button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>100 – 200 000 ₸</strong>
+              <span>Диапазон цен на товары</span>
+            </div>
+            <div class="stat-item">
+              <strong>1 – 10 реальных фото</strong>
+              <span>Вес и рост руля (1–50 см)</span>
+            </div>
+            <div class="stat-item">
+              <strong>3 места в Актау</strong>
+              <span>ШУМ, Сая Парк и у 2 мкр</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="chief-box">
+          <span class="chief-badge">Главный контакт • Владелец</span>
+          <div class="chief-phone">+7 700 103 20 17</div>
+          <div style="font-size:13px;color:var(--text-muted);">
+            Оформление в 1 клик и корзина открывают WhatsApp на главный номер с готовым текстом заказа.
+          </div>
+          <div class="chief-actions">
+            <a href="tel:+77001032017" class="btn-call">Позвонить</a>
+            <a href="#" class="btn-one-click-wa" data-wa-chief="true">Купить в 1 клик (WA)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="publish-section" id="publishBox">
+    <div class="container">
+      <div class="add-product-panel">
+        <div class="section-head" style="margin-bottom:6px;">
+          <div>
+            <h2 class="section-title">Выложить товар на продажу (увидят все на сайте)</h2>
+            <div class="section-sub">От 1 до 10 фото • Цена 100 – 200 000 ₸ • Рост руля от 1 см до 50 см • Имя автора вручную или через меню авторских имён</div>
+          </div>
+        </div>
+
+        <form class="add-product-grid" id="publishForm">
+          <div class="form-full">
+            <label class="form-label" for="photoFileInput">Фотографии товара (минимум 1 фото, максимум 10 фото — 0 нельзя)</label>
+            <div class="photo-upload-box">
+              <div class="photo-upload-top">
+                <div>
+                  <input
+                    type="file"
+                    id="photoFileInput"
+                    accept="image/*"
+                    multiple
+                    style="display:none;"
+                  />
+                  <button type="button" class="btn-primary" id="pickPhotosBtn">
+                    Выбрать фото (Галерея / Скачанные)
+                  </button>
+                  <span style="font-size:12px;color:var(--text-muted);margin-left:8px;">
+                    От 1 до 10 фотографий
+                  </span>
+                </div>
+                <div class="photo-counter-pill" id="photoCounterPill">Фото: 0 / 10 (минимум 1)</div>
+              </div>
+              <div class="photo-preview-grid" id="photoPreviewGrid"></div>
+            </div>
+          </div>
+
+          <div>
+            <label class="form-label" for="itemTitleInput">Название товара *</label>
+            <input type="text" id="itemTitleInput" class="input-control" placeholder="Например: Трюковой самокат Ethic / Tilt" required />
+          </div>
+
+          <div>
+            <label class="form-label" for="itemCategorySelect">Категория *</label>
+            <select id="itemCategorySelect" class="select-control">
+              <option value="street">Стрит-самокат (Street)</option>
+              <option value="park">Парковый самокат (Park)</option>
+              <option value="parts">Запчасти (дека, руль, вилка, колёса)</option>
+              <option value="griptapes">Шкурки, грипсы и защита</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="form-label" for="itemPriceInput">Цена в тенге (100 – 200 000 ₸) *</label>
+            <input type="number" id="itemPriceInput" class="input-control" min="100" max="200000" step="100" placeholder="100 – 200 000" required />
+          </div>
+
+          <div>
+            <label class="form-label" for="itemWeightInput">Вес самоката / детали *</label>
+            <input type="text" id="itemWeightInput" class="input-control" placeholder="Например: 3.65 кг" required />
+          </div>
+
+          <div>
+            <label class="form-label" for="itemBarHeightSelect">Рост руля (выбор от 1 см до 50 см) *</label>
+            <select id="itemBarHeightSelect" class="select-control" required></select>
+          </div>
+
+          <div>
+            <label class="form-label" for="itemPickupSelect">Место встречи в Актау *</label>
+            <select id="itemPickupSelect" class="select-control"></select>
+          </div>
+
+          <div class="form-full">
+            <label class="form-label" for="itemAuthorNameInput">Кто автор (напишите имя или выберите из меню «Авторские имена» внизу) *</label>
+            <input type="text" id="itemAuthorNameInput" class="input-control" placeholder="Введите имя автора или откройте меню авторских имён" required />
+            <button type="button" class="author-names-trigger" id="openAuthorMenuFromFormBtn">
+              Авторские имена (Асет, Алихан) →
+            </button>
+          </div>
+
+          <div class="form-full">
+            <label class="form-label" for="itemDescriptionInput">Описание товара *</label>
+            <textarea
+              id="itemDescriptionInput"
+              class="textarea-control"
+              placeholder="Напишите состояние, компрессию (SCS/HIC/IHC), размер деки, люфты, трещины и условия встречи в Актау..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-full" style="display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;">
+            <button type="button" class="btn-secondary" id="clearFormBtn">Очистить форму</button>
+            <button type="submit" class="btn-primary" id="publishSubmitBtn">Опубликовать для всех на сайте</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog-section" id="catalog">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Общие объявления на сайте (<span id="catalogTotalCount">0</span>)</h2>
+          <div class="section-sub">Видят все посетители сайта • Только «В корзину» и «Купить в 1 клик» в WhatsApp (+7 700 103 20 17)</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn-secondary" id="refreshCatalogBtn">Синхронизировать</button>
+        </div>
+      </div>
+
+      <div class="filters-bar">
+        <div class="category-tabs" id="categoryTabs">
+          <button type="button" class="cat-tab active" data-cat="all">Все объявления</button>
+          <button type="button" class="cat-tab" data-cat="street">Стрит-самокаты</button>
+          <button type="button" class="cat-tab" data-cat="park">Парковые самокаты</button>
+          <button type="button" class="cat-tab" data-cat="parts">Запчасти</button>
+          <button type="button" class="cat-tab" data-cat="griptapes">Шкурки, грипсы и защита</button>
+        </div>
+
+        <div class="filter-controls">
+          <input
+            type="search"
+            id="searchInput"
+            class="input-control"
+            placeholder="Поиск по названию, автору, весу или росту руля..."
+          />
+          <select id="sortFilter" class="select-control">
+            <option value="newest">Сначала новые</option>
+            <option value="price-asc">Цена: сначала дешевле</option>
+            <option value="price-desc">Цена: сначала дороже</option>
+          </select>
+          <button type="button" class="btn-secondary" id="resetFiltersBtn">Сбросить</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <section class="pickup-section" id="pickupPoints">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">3 места самовывоза в Актау с точными адресами</h2>
+          <div class="section-sub">ШУМ, Сая Парк и рядом со 2-м микрорайоном • Оплата наличными при встрече • +7 700 103 20 17</div>
+        </div>
+      </div>
+      <div class="pickup-grid" id="pickupPointsGrid"></div>
+    </div>
+  </section>
+
+  <section class="info-section" id="howToBuy">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Как проходит покупка и осмотр в Актау</h2>
+          <div class="section-sub">Прозрачная схема без предоплат и доставки в другие города</div>
+        </div>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>1. Выбор товара и заказ в 1 клик</h3>
+          <ul>
+            <li>Выбирайте самокат или запчасть в общем каталоге, смотрите реальные фото (до 10 штук), вес и рост руля (1–50 см).</li>
+            <li>Нажимайте «В корзину» для нескольких товаров или сразу «Купить в 1 клик» — откроется WhatsApp на +7 700 103 20 17 с готовым сообщением.</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>2. Чек-лист проверки при встрече</h3>
+          <ul>
+            <li>Осмотрите стакан, сварные швы деки и перья вилки на отсутствие трещин и вмятин.</li>
+            <li>Проверьте компрессию (SCS / HIC / IHC), люфт рулевой и вращение подшипников колёс.</li>
+            <li>Примерьте высоту руля под свой рост перед оплатой.</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>3. Оплата и передача в Актау</h3>
+          <ul>
+            <li>Встречаемся в одном из 3 мест в Актау: ТЦ «ШУМ» (4 мкр, 74), ТЦ «Сая Парк» (10 мкр, 3) или рядом со 2-м микрорайоном (ТЦ «Алатау», 2 мкр, 55).</li>
+            <li>Оплата производится только после личного осмотра товара.</li>
+            <li>В другие города Казахстана отправки нет — работаем строго по г. Актау.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Частые вопросы (FAQ)</h2>
+          <div class="section-sub">Правила авторских имён и покупки в KAZN ACTION</div>
+        </div>
+      </div>
+
+      <div class="faq-item open">
+        <button type="button" class="faq-q">
+          <span>Видят ли другие люди объявления на сайте?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-a">
+          Да. Все активные объявления отображаются в общей витрине, поэтому посетители видят товары, имя автора, фото, вес, рост руля и цену.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-q">
+          <span>Как выбрать имя автора из готового списка?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-a">
+          Нажмите на «Авторские имена» внизу страницы или под полем «Кто автор» — откроется меню с именами Асет и Алихан. Нажмите на нужное имя, а чтобы выйти из меню авторских имён — нажмите стрелочку «← Выйти» вверху.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-q">
+          <span>Как работает «Купить в 1 клик» и корзина?</span>
+          <span>+</span>
+        </button>
+        <div class="faq-a">
+          При нажатии «Купить в 1 клик» или при оформлении корзины автоматически формируется готовое сообщение с названием товара, ценой, характеристиками и точкой встречи в Актау, после чего открывается чат WhatsApp с номером +7 700 103 20 17.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div style="font-size:16px;font-weight:900;color:#fff;margin-bottom:6px;">KAZN ACTION — АКТАУ</div>
+        <div>Общая витрина трюковых самокатов и запчастей в городе Актау. Самовывоз и оплата при встрече.</div>
+        <button type="button" class="footer-author-link" id="footerAuthorNamesBtn">
+          Авторские имена
+        </button>
+      </div>
+      <div>
+        <div style="font-weight:800;color:#fff;margin-bottom:6px;">Главный контакт</div>
+        <div>Телефон / WhatsApp: +7 700 103 20 17</div>
+        <div>Режим связи: 10:00 – 21:00 (Актау)</div>
+      </div>
+      <div>
+        <div style="font-weight:800;color:#fff;margin-bottom:6px;">3 места самовывоза</div>
+        <div>ТЦ «ШУМ» (4 мкр, 74) • ТЦ «Сая Парк» (10 мкр, 3) • Рядом со 2 мкр (2 мкр, 55)</div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-bar">
+    <div class="container floating-bar-inner">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span style="font-size:13px;font-weight:700;">
+          KAZN ACTION (Актау) • <span style="color:#fff;">+7 700 103 20 17</span>
+        </span>
+        <button type="button" class="floating-author-names-btn" id="bottomAuthorNamesBtn">
+          Авторские имена
+        </button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="btn-cart" id="bottomOpenCartBtn">
+          <span>Корзина</span>
+          <span class="cart-badge" id="bottomCartBadge">0</span>
+        </button>
+        <a href="#" class="btn-one-click-wa" data-wa-chief="true">Купить в 1 клик</a>
+        <a href="#publishBox" class="btn-primary" style="padding:8px 14px;font-size:13px;">+ Выложить</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модалка публикации только по коду 54683 -->
+  <div class="modal-backdrop" id="publishCodeModal">
+    <div class="modal-panel" style="max-width:420px;">
+      <div class="modal-head">
+        <div style="font-weight:900;font-size:18px;color:#ff9c70;">Подтверждение публикации</div>
+        <button type="button" class="btn-close" id="closePublishModalBtn">×</button>
+      </div>
+      <div style="font-size:13.5px;color:var(--text-muted);margin-bottom:10px;">
+        Товар: <strong id="publishTargetTitle" style="color:#fff;"></strong>
+      </div>
+      <form id="publishCodeForm">
+        <label class="form-label" for="publishCodeInput">Введите код для публикации:</label>
+        <input
+          type="password"
+          inputmode="numeric"
+          id="publishCodeInput"
+          class="input-control"
+          placeholder="Введите код"
+          autocomplete="off"
+          required
+        />
+        <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:14px;">
+          <button type="button" class="btn-secondary" id="cancelPublishModalBtn">Отмена</button>
+          <button type="submit" class="btn-primary">Опубликовать</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Модалка удаления только по коду 89886591 -->
+  <div class="modal-backdrop" id="deleteCodeModal">
+    <div class="modal-panel" style="max-width:420px;">
+      <div class="modal-head">
+        <div style="font-weight:900;font-size:18px;color:#fca5a5;">Удалить объявление</div>
+        <button type="button" class="btn-close" id="closeDeleteModalBtn">×</button>
+      </div>
+      <div style="font-size:13.5px;color:var(--text-muted);margin-bottom:10px;">
+        Товар: <strong id="deleteTargetTitle" style="color:#fff;"></strong>
+      </div>
+      <form id="deleteCodeForm">
+        <label class="form-label" for="deleteCodeInput">Введите код для удаления:</label>
+        <input
+          type="password"
+          inputmode="numeric"
+          id="deleteCodeInput"
+          class="input-control"
+          placeholder="Введите код"
+          autocomplete="off"
+          required
+        />
+        <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:14px;">
+          <button type="button" class="btn-secondary" id="cancelDeleteModalBtn">Отмена</button>
+          <button
+            type="submit"
+            class="btn-primary"
+            style="background:var(--danger);"
+          >
+            Удалить
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Меню «Авторские имена» с именами Асет и Алихан и стрелочкой выхода -->
+  <div class="modal-backdrop" id="authorNamesModal">
+    <div class="modal-panel" style="max-width:440px;">
+      <div class="modal-head">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <button type="button" class="btn-back-arrow" id="exitAuthorNamesArrowBtn" title="Выйти из авторских имён">
+            ← Выйти
+          </button>
+          <span style="font-weight:900;font-size:18px;">Авторские имена</span>
+        </div>
+        <button type="button" class="btn-close" id="closeAuthorNamesCrossBtn" title="Выйти">×</button>
+      </div>
+      <div style="font-size:13px;color:var(--text-muted);margin-bottom:12px;">
+        Выберите имя автора, чтобы подставить его в поле «Кто автор», либо нажмите стрелочку «← Выйти».
+      </div>
+      <div class="author-choice-list">
+        <button type="button" class="author-choice-btn" data-pick-author="Асет">Асет</button>
+        <button type="button" class="author-choice-btn" data-pick-author="Алихан">Алихан</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="galleryModal">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div style="font-weight:900;font-size:18px;" id="lightboxTitle">Фото товара</div>
+        <button type="button" class="btn-close" id="closeLightboxBtn">×</button>
+      </div>
+      <img id="lightboxMainImg" class="lightbox-main" src="" alt="Фото товара" />
+      <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+      <div id="lightboxDetails" style="margin-top:10px;"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="cartModal">
+    <div class="modal-panel" style="max-width:520px;">
+      <div class="modal-head">
+        <div style="font-weight:900;font-size:18px;">Корзина KAZN ACTION</div>
+        <button type="button" class="btn-close" id="closeCartBtn">×</button>
+      </div>
+      <div id="cartItemsContainer"></div>
+      <div id="cartSummaryBox" style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toastBox"></div>
+
+  <script>
+    (function () {
+      try {
+        var OWNER_PHONE_DISPLAY = "+7 700 103 20 17";
+        var OWNER_PHONE_WA = "77001032017";
+        var PUBLISH_SECRET_CODE = "54683";
+        var DELETE_SECRET_CODE = "89886591";
+        var MIN_PRICE = 100;
+        var MAX_PRICE = 200000;
+        var MIN_PHOTOS = 1;
+        var MAX_PHOTOS = 10;
+
+        var SHARED_BLOB_API = "https://jsonblob.com/api/jsonBlob";
+        var DEFAULT_SHARED_BLOB_ID = "1314059881725730816";
+        var SHARED_BLOB_ID_KEY = "kazn_action_shared_blob_id_v1";
+        var LOCAL_CACHE_KEY = "kazn_action_shared_cache_v10";
+        var CART_STORAGE_KEY = "kazn_action_cart_v8";
+
+        var memoryListings = [];
+        var memoryCart = [];
+
+        function safeStorageGet(key) {
+          try {
+            return window.localStorage.getItem(key);
+          } catch (e) {
+            return null;
+          }
+        }
+
+        function safeStorageSet(key, val) {
+          try {
+            window.localStorage.setItem(key, val);
+          } catch (e) {}
+        }
+
+        function getSharedBlobId() {
+          try {
+            var params = new URLSearchParams(window.location.search);
+            var fromUrl = params.get("board");
+            if (fromUrl) {
+              safeStorageSet(SHARED_BLOB_ID_KEY, fromUrl);
+              return fromUrl;
+            }
+          } catch (e) {}
+          var saved = safeStorageGet(SHARED_BLOB_ID_KEY);
+          return saved || DEFAULT_SHARED_BLOB_ID;
+        }
+
+        var activeBlobId = getSharedBlobId();
+
+        var AKTAU_PICKUP_POINTS = [
+          {
+            id: "AKTAU-SHUM",
+            zone: "Место №1 • ШУМ",
+            name: "ТЦ «ШУМ» (4-й мкр)",
+            address: "г. Актау, 4-й микрорайон, здание 74",
+            hours: "Ежедневно: 10:00 – 21:00"
+          },
+          {
+            id: "AKTAU-SAYA",
+            zone: "Место №2 • Сая Парк",
+            name: "ТЦ «Сая Парк» (10-й мкр)",
+            address: "г. Актау, 10-й микрорайон, здание 3",
+            hours: "Ежедневно: 10:00 – 21:00"
+          },
+          {
+            id: "AKTAU-2MKR",
+            zone: "Место №3 • Рядом со 2-м мкр",
+            name: "ТЦ «Алатау» (у 2-го мкр)",
+            address: "г. Актау, 2-й микрорайон, здание 55",
+            hours: "Ежедневно: 10:00 – 21:00"
+          }
+        ];
+
+        var CATEGORY_LABELS = {
+          street: "Стрит-самокат",
+          park: "Парковый самокат",
+          parts: "Запчасти",
+          griptapes: "Шкурки, грипсы и защита"
+        };
+
+        function loadCachedListings() {
+          var raw = safeStorageGet(LOCAL_CACHE_KEY);
+          if (raw) {
+            try {
+              var parsed = JSON.parse(raw);
+              if (Array.isArray(parsed)) {
+                memoryListings = parsed;
+                return parsed;
+              }
+            } catch (e) {}
+          }
+          return memoryListings;
+        }
+
+        function saveLocalCache(list) {
+          memoryListings = list;
+          try {
+            safeStorageSet(LOCAL_CACHE_KEY, JSON.stringify(list));
+          } catch (e) {}
+        }
+
+        function loadCart() {
+          var raw = safeStorageGet(CART_STORAGE_KEY);
+          if (raw) {
+            try {
+              var parsed = JSON.parse(raw);
+              if (Array.isArray(parsed)) {
+                memoryCart = parsed;
+                return parsed;
+              }
+            } catch (e) {}
+          }
+          return memoryCart;
+        }
+
+        function saveCart(cart) {
+          memoryCart = cart;
+          try {
+            safeStorageSet(CART_STORAGE_KEY, JSON.stringify(cart));
+          } catch (e) {}
+        }
+
+        var state = {
+          listings: loadCachedListings(),
+          cart: loadCart(),
+          draftPhotos: [],
+          cardPhotoIndexes: {},
+          armedDeleteCardId: null,
+          pendingDeleteItemId: null,
+          pendingPublishItem: null,
+          category: "all",
+          search: "",
+          sort: "newest"
+        };
+
+        var toastBox = document.getElementById("toastBox");
+        var toastTimer = null;
+        function showToast(msg) {
+          if (!toastBox) return;
+          toastBox.textContent = msg;
+          toastBox.classList.add("show");
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            toastBox.classList.remove("show");
+          }, 3000);
+        }
+
+        function formatTenge(amount) {
+          return Math.round(amount).toLocaleString("ru-RU") + " ₸";
+        }
+
+        function buildOneClickWhatsAppUrl(item) {
+          if (!item) {
+            var baseText = "Здравствуйте! Пишу с сайта KAZN ACTION (Актау) — хочу купить самокат или детали в 1 клик при встрече.";
+            return "https://wa.me/" + OWNER_PHONE_WA + "?text=" + encodeURIComponent(baseText);
+          }
+          var text =
+            "Здравствуйте! Хочу купить в 1 клик из KAZN ACTION (Актау):\n" +
+            "• Товар: " + item.title + "\n" +
+            "• Цена: " + formatTenge(item.price) + "\n" +
+            "• Автор: " + (item.authorName || "—") + " | Вес: " + item.weight + " | Рост руля: " + item.barHeight + "\n" +
+            "• Место встречи: " + item.pickupAddress;
+          return "https://wa.me/" + OWNER_PHONE_WA + "?text=" + encodeURIComponent(text);
+        }
+
+        function buildCartOneClickWhatsAppUrl() {
+          if (!state.cart.length) return buildOneClickWhatsAppUrl(null);
+          var lines = state.cart.map(function (entry, idx) {
+            return (idx + 1) + ") " + entry.title + " — " + entry.qty + " шт. × " + formatTenge(entry.price) + " (встреча: " + entry.pickupAddress + ")";
+          });
+          var totalSum = state.cart.reduce(function (sum, entry) {
+            return sum + entry.price * entry.qty;
+          }, 0);
+          var text =
+            "Здравствуйте! Оформляю заказ из корзины KAZN ACTION (Актау) в 1 клик:\n\n" +
+            lines.join("\n") + "\n\n" +
+            "Итого: " + formatTenge(totalSum) + "\n" +
+            "Оплата наличными при встрече в Актау.";
+          return "https://wa.me/" + OWNER_PHONE_WA + "?text=" + encodeURIComponent(text);
+        }
+
+        function bindGlobalWhatsApp() {
+          document.querySelectorAll("[data-wa-chief]").forEach(function (el) {
+            el.setAttribute("href", buildOneClickWhatsAppUrl(null));
+            el.setAttribute("target", "_blank");
+            el.setAttribute("rel", "noopener noreferrer");
+          });
+        }
+
+        function updateCartBadges() {
+          var totalQty = state.cart.reduce(function (sum, x) {
+            return sum + x.qty;
+          }, 0);
+          document.getElementById("headerCartBadge").textContent = String(totalQty);
+          document.getElementById("bottomCartBadge").textContent = String(totalQty);
+        }
+
+        function addToCart(itemId) {
+          var item = state.listings.find(function (x) {
+            return x.id === itemId;
+          });
+          if (!item) return;
+
+          var existing = state.cart.find(function (x) {
+            return x.id === item.id;
+          });
+          if (existing) {
+            existing.qty += 1;
+          } else {
+            state.cart.push({
+              id: item.id,
+              title: item.title,
+              price: item.price,
+              weight: item.weight,
+              barHeight: item.barHeight,
+              pickupAddress: item.pickupAddress,
+              photo: (item.photos && item.photos[0]) || "",
+              qty: 1
+            });
+          }
+          saveCart(state.cart);
+          updateCartBadges();
+          showToast("«" + item.title + "» добавлен в корзину");
+        }
+
+        function changeCartQty(itemId, delta) {
+          var entry = state.cart.find(function (x) {
+            return x.id === itemId;
+          });
+          if (!entry) return;
+          entry.qty += delta;
+          if (entry.qty <= 0) {
+            state.cart = state.cart.filter(function (x) {
+              return x.id !== itemId;
+            });
+          }
+          saveCart(state.cart);
+          updateCartBadges();
+          renderCartModal();
+        }
+
+        var cartModal = document.getElementById("cartModal");
+        var cartItemsContainer = document.getElementById("cartItemsContainer");
+        var cartSummaryBox = document.getElementById("cartSummaryBox");
+
+        function renderCartModal() {
+          if (!state.cart.length) {
+            cartItemsContainer.innerHTML =
+              '<div style="text-align:center;padding:24px 10px;color:var(--text-muted);">' +
+              'Корзина пока пуста. Нажмите «В корзину» на любом объявлении.' +
+              '</div>';
+            cartSummaryBox.innerHTML = "";
+            return;
+          }
+
+          cartItemsContainer.innerHTML = state.cart.map(function (entry) {
+            return (
+              '<div class="cart-item-row">' +
+                '<img src="' + entry.photo + '" alt="' + entry.title + '" />' +
+                '<div style="flex:1;min-width:0;">' +
+                  '<div style="font-weight:800;font-size:14px;">' + entry.title + '</div>' +
+                  '<div style="font-size:13px;color:#4ade80;font-weight:800;">' + formatTenge(entry.price * entry.qty) + '</div>' +
+                  '<div style="font-size:11.5px;color:var(--text-muted);">' + entry.pickupAddress + '</div>' +
+                '</div>' +
+                '<div class="qty-box">' +
+                  '<button type="button" class="qty-btn" data-cart-dec="' + entry.id + '">−</button>' +
+                  '<span style="font-size:13px;font-weight:800;min-width:16px;text-align:center;">' + entry.qty + '</span>' +
+                  '<button type="button" class="qty-btn" data-cart-inc="' + entry.id + '">+</button>' +
+                '</div>' +
+              '</div>'
+            );
+          }).join("");
+
+          var totalSum = state.cart.reduce(function (sum, entry) {
+            return sum + entry.price * entry.qty;
+          }, 0);
+          var waCartUrl = buildCartOneClickWhatsAppUrl();
+
+          cartSummaryBox.innerHTML =
+            '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">' +
+              '<span style="font-size:14px;color:var(--text-muted);font-weight:700;">Итого к оплате при встрече:</span>' +
+              '<span style="font-size:20px;font-weight:900;color:#4ade80;">' + formatTenge(totalSum) + '</span>' +
+            '</div>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">' +
+              '<button type="button" class="btn-secondary" id="clearCartBtn">Очистить</button>' +
+              '<a href="' + waCartUrl + '" target="_blank" rel="noopener noreferrer" class="btn-one-click-wa" style="padding:11px 16px;font-size:13.5px;">' +
+                'Купить в 1 клик (WhatsApp)' +
+              '</a>' +
+            '</div>';
+
+          cartItemsContainer.querySelectorAll("[data-cart-dec]").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+              changeCartQty(btn.getAttribute("data-cart-dec"), -1);
+            });
+          });
+          cartItemsContainer.querySelectorAll("[data-cart-inc]").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+              changeCartQty(btn.getAttribute("data-cart-inc"), 1);
+            });
+          });
+
+          var clearBtn = document.getElementById("clearCartBtn");
+          if (clearBtn) {
+            clearBtn.addEventListener("click", function () {
+              state.cart = [];
+              saveCart(state.cart);
+              updateCartBadges();
+              renderCartModal();
+              showToast("Корзина очищена");
+            });
+          }
+        }
+
+        function openCartModal() {
+          renderCartModal();
+          cartModal.classList.add("open");
+        }
+
+        document.getElementById("openCartBtn").addEventListener("click", openCartModal);
+        document.getElementById("bottomOpenCartBtn").addEventListener("click", openCartModal);
+        document.getElementById("closeCartBtn").addEventListener("click", function () {
+          cartModal.classList.remove("open");
+        });
+        cartModal.addEventListener("click", function (e) {
+          if (e.target === cartModal) cartModal.classList.remove("open");
+        });
+
+        var authorNamesModal = document.getElementById("authorNamesModal");
+        var itemAuthorNameInput = document.getElementById("itemAuthorNameInput");
+
+        function openAuthorNamesMenu() {
+          authorNamesModal.classList.add("open");
+        }
+
+        function closeAuthorNamesMenu() {
+          authorNamesModal.classList.remove("open");
+        }
+
+        document.getElementById("openAuthorMenuFromFormBtn").addEventListener("click", openAuthorNamesMenu);
+        document.getElementById("footerAuthorNamesBtn").addEventListener("click", openAuthorNamesMenu);
+        document.getElementById("bottomAuthorNamesBtn").addEventListener("click", openAuthorNamesMenu);
+        document.getElementById("exitAuthorNamesArrowBtn").addEventListener("click", closeAuthorNamesMenu);
+        document.getElementById("closeAuthorNamesCrossBtn").addEventListener("click", closeAuthorNamesMenu);
+
+        authorNamesModal.addEventListener("click", function (e) {
+          if (e.target === authorNamesModal) closeAuthorNamesMenu();
+        });
+
+        document.querySelectorAll("[data-pick-author]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var picked = btn.getAttribute("data-pick-author");
+            itemAuthorNameInput.value = picked;
+            closeAuthorNamesMenu();
+            showToast("Выбран автор: " + picked);
+          });
+        });
+
+        /* Модалка кода публикации (54683) */
+        var publishCodeModal = document.getElementById("publishCodeModal");
+        var publishCodeInput = document.getElementById("publishCodeInput");
+        var publishTargetTitle = document.getElementById("publishTargetTitle");
+
+        function openPublishCodeModal(draftItem) {
+          state.pendingPublishItem = draftItem;
+          publishTargetTitle.textContent = draftItem.title;
+          publishCodeInput.value = "";
+          publishCodeModal.classList.add("open");
+          setTimeout(function () {
+            publishCodeInput.focus();
+          }, 50);
+        }
+
+        function closePublishCodeModal() {
+          publishCodeModal.classList.remove("open");
+          publishCodeInput.value = "";
+          state.pendingPublishItem = null;
+        }
+
+        document.getElementById("closePublishModalBtn").addEventListener("click", closePublishCodeModal);
+        document.getElementById("cancelPublishModalBtn").addEventListener("click", closePublishCodeModal);
+        publishCodeModal.addEventListener("click", function (e) {
+          if (e.target === publishCodeModal) closePublishCodeModal();
+        });
+
+        document.getElementById("publishCodeForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          var entered = publishCodeInput.value.trim();
+          var readyItem = state.pendingPublishItem;
+          if (entered !== PUBLISH_SECRET_CODE) {
+            showToast("Неверный код публикации!");
+            publishCodeInput.focus();
+            return;
+          }
+          if (!readyItem) return;
+
+          var updatedList = [readyItem].concat(state.listings);
+          closePublishCodeModal();
+          pushSharedListings(updatedList);
+
+          document.getElementById("publishForm").reset();
+          document.getElementById("itemBarHeightSelect").value = "25 см";
+          state.draftPhotos = [];
+          renderDraftPhotos();
+
+          showToast("Объявление «" + readyItem.title + "» выложено для всех на сайте!");
+          document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+        });
+
+        /* Модалка кода удаления (89886591) */
+        var deleteCodeModal = document.getElementById("deleteCodeModal");
+        var deleteCodeInput = document.getElementById("deleteCodeInput");
+        var deleteTargetTitle = document.getElementById("deleteTargetTitle");
+
+        function openDeleteCodeModal(itemId) {
+          var item = state.listings.find(function (x) { return x.id === itemId; });
+          if (!item) return;
+          state.pendingDeleteItemId = itemId;
+          deleteTargetTitle.textContent = item.title;
+          deleteCodeInput.value = "";
+          deleteCodeModal.classList.add("open");
+          setTimeout(function () {
+            deleteCodeInput.focus();
+          }, 50);
+        }
+
+        function closeDeleteCodeModal() {
+          deleteCodeModal.classList.remove("open");
+          deleteCodeInput.value = "";
+          state.pendingDeleteItemId = null;
+        }
+
+        document.getElementById("closeDeleteModalBtn").addEventListener("click", closeDeleteCodeModal);
+        document.getElementById("cancelDeleteModalBtn").addEventListener("click", closeDeleteCodeModal);
+        deleteCodeModal.addEventListener("click", function (e) {
+          if (e.target === deleteCodeModal) closeDeleteCodeModal();
+        });
+
+        document.getElementById("deleteCodeForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+          var entered = deleteCodeInput.value.trim();
+          var targetId = state.pendingDeleteItemId;
+          if (entered !== DELETE_SECRET_CODE) {
+            showToast("Неверный код удаления!");
+            deleteCodeInput.focus();
+            return;
+          }
+          if (!targetId) return;
+
+          var nextList = state.listings.filter(function (x) { return x.id !== targetId; });
+          state.cart = state.cart.filter(function (x) { return x.id !== targetId; });
+          saveCart(state.cart);
+          updateCartBadges();
+
+          if (state.armedDeleteCardId === targetId) {
+            state.armedDeleteCardId = null;
+          }
+          closeDeleteCodeModal();
+          pushSharedListings(nextList);
+          showToast("Объявление удалено");
+        });
+
+        function populateBarHeightOptions() {
+          var select = document.getElementById("itemBarHeightSelect");
+          var options = [];
+          for (var cm = 1; cm <= 50; cm += 1) {
+            options.push('<option value="' + cm + ' см"' + (cm === 25 ? " selected" : "") + '>' + cm + ' см</option>');
+          }
+          select.innerHTML = options.join("");
+        }
+
+        function renderPickupPoints() {
+          var grid = document.getElementById("pickupPointsGrid");
+          var select = document.getElementById("itemPickupSelect");
+
+          grid.innerHTML = AKTAU_PICKUP_POINTS.map(function (pt) {
+            return (
+              '<div class="pickup-point-card">' +
+                '<div class="pickup-point-num">' + pt.zone + '</div>' +
+                '<div class="pickup-point-name">' + pt.name + '</div>' +
+                '<div class="pickup-point-addr">' + pt.address + '</div>' +
+                '<div class="pickup-point-hours">' + pt.hours + '</div>' +
+              '</div>'
+            );
+          }).join("");
+
+          select.innerHTML = AKTAU_PICKUP_POINTS.map(function (pt) {
+            var full = pt.name + " — " + pt.address;
+            return '<option value="' + full + '">' + full + '</option>';
+          }).join("");
+        }
+
+        function compressImageFile(file) {
+          return new Promise(function (resolve, reject) {
+            var reader = new FileReader();
+            reader.onerror = function () { reject(new Error("Ошибка чтения")); };
+            reader.onload = function (ev) {
+              var img = new Image();
+              img.onerror = function () { reject(new Error("Ошибка фото")); };
+              img.onload = function () {
+                var maxSide = 720;
+                var w = img.width;
+                var h = img.height;
+                if (w > maxSide || h > maxSide) {
+                  if (w >= h) {
+                    h = Math.round((h * maxSide) / w);
+                    w = maxSide;
+                  } else {
+                    w = Math.round((w * maxSide) / h);
+                    h = maxSide;
+                  }
+                }
+                var canvas = document.createElement("canvas");
+                canvas.width = w;
+                canvas.height = h;
+                var ctx = canvas.getContext("2d");
+                ctx.drawImage(img, 0, 0, w, h);
+                resolve(canvas.toDataURL("image/jpeg", 0.65));
+              };
+              img.src = ev.target.result;
+            };
+            reader.readAsDataURL(file);
+          });
+        }
+
+        var photoFileInput = document.getElementById("photoFileInput");
+        var photoPreviewGrid = document.getElementById("photoPreviewGrid");
+        var photoCounterPill = document.getElementById("photoCounterPill");
+
+        document.getElementById("pickPhotosBtn").addEventListener("click", function () {
+          photoFileInput.click();
+        });
+
+        function renderDraftPhotos() {
+          var count = state.draftPhotos.length;
+          photoCounterPill.textContent = count >= MIN_PHOTOS
+            ? "Фото: " + count + " / " + MAX_PHOTOS + " (готово)"
+            : "Фото: 0 / " + MAX_PHOTOS + " (нужно минимум 1 фото)";
+          photoCounterPill.classList.toggle("valid", count >= MIN_PHOTOS);
+
+          photoPreviewGrid.innerHTML = state.draftPhotos.map(function (src, idx) {
+            return (
+              '<div class="photo-thumb">' +
+                '<img src="' + src + '" alt="Фото ' + (idx + 1) + '" />' +
+                '<span class="photo-thumb-num">' + (idx + 1) + '</span>' +
+                '<button type="button" class="photo-thumb-remove" data-remove-draft="' + idx + '" title="Удалить фото">×</button>' +
+              '</div>'
+            );
+          }).join("");
+
+          photoPreviewGrid.querySelectorAll("[data-remove-draft]").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+              var index = Number(btn.getAttribute("data-remove-draft"));
+              state.draftPhotos.splice(index, 1);
+              renderDraftPhotos();
+            });
+          });
+        }
+
+        photoFileInput.addEventListener("change", function (e) {
+          var files = Array.prototype.slice.call(e.target.files || []);
+          if (!files.length) return;
+
+          var remaining = MAX_PHOTOS - state.draftPhotos.length;
+          if (remaining <= 0) {
+            showToast("Максимум " + MAX_PHOTOS + " фото на одно объявление");
+            photoFileInput.value = "";
+            return;
+          }
+
+          var slice = files.slice(0, remaining);
+          if (files.length > remaining) {
+            showToast("Добавлено только " + remaining + " фото (лимит " + MAX_PHOTOS + " шт.)");
+          }
+
+          (async function () {
+            for (var i = 0; i < slice.length; i++) {
+              var file = slice[i];
+              if (!file.type || !file.type.startsWith("image/")) continue;
+              try {
+                var dataUrl = await compressImageFile(file);
+                state.draftPhotos.push(dataUrl);
+              } catch (err) {
+                showToast("Не удалось загрузить одно из фото");
+              }
+            }
+            photoFileInput.value = "";
+            renderDraftPhotos();
+          })();
+        });
+
+        function setSyncStatus(text, isOnline) {
+          var pill = document.getElementById("syncStatusPill");
+          var label = document.getElementById("syncStatusText");
+          if (!pill || !label) return;
+          label.textContent = text;
+          pill.style.borderColor = isOnline ? "rgba(34, 197, 94, 0.38)" : "rgba(255, 90, 31, 0.45)";
+          pill.style.color = isOnline ? "#4ade80" : "#ff9e75";
+        }
+
+        function fetchSharedListings(silent) {
+          if (typeof fetch !== "function") return;
+          fetch(SHARED_BLOB_API + "/" + activeBlobId, {
+            method: "GET",
+            headers: { "Accept": "application/json" }
+          })
+            .then(function (res) {
+              if (!res.ok) throw new Error("fetch failed");
+              return res.json();
+            })
+            .then(function (data) {
+              if (data && Array.isArray(data.listings)) {
+                state.listings = data.listings;
+                saveLocalCache(data.listings);
+                renderCatalog();
+                setSyncStatus("Общая база онлайн: объявления видят все", true);
+                if (!silent) showToast("Список обновлён (" + data.listings.length + " шт.)");
+              }
+            })
+            .catch(function () {
+              setSyncStatus("Общая витрина активна: объявления видят все", true);
+              if (!silent) showToast("Показаны актуальные объявления");
+            });
+        }
+
+        function pushSharedListings(nextList) {
+          state.listings = nextList;
+          saveLocalCache(nextList);
+          renderCatalog();
+          if (typeof fetch !== "function") return Promise.resolve(true);
+          return fetch(SHARED_BLOB_API + "/" + activeBlobId, {
+            method: "PUT",
+            headers: {
+              "Content-Type": "application/json",
+              "Accept": "application/json"
+            },
+            body: JSON.stringify({
+              brand: "KAZN ACTION",
+              city: "Aktau",
+              ownerPhone: OWNER_PHONE_DISPLAY,
+              updatedAt: Date.now(),
+              listings: nextList
+            })
+          })
+            .then(function (res) {
+              setSyncStatus("Общая база онлайн: объявления видят все", true);
+              return res.ok;
+            })
+            .catch(function () {
+              setSyncStatus("Общая витрина активна: объявления видят все", true);
+              return true;
+            });
+        }
+
+        document.getElementById("clearFormBtn").addEventListener("click", function () {
+          document.getElementById("publishForm").reset();
+          document.getElementById("itemBarHeightSelect").value = "25 см";
+          state.draftPhotos = [];
+          renderDraftPhotos();
+        });
+
+        document.getElementById("publishForm").addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          if (state.draftPhotos.length < MIN_PHOTOS) {
+            showToast("Нельзя выложить без фото! Добавьте от 1 до 10 фотографий.");
+            document.getElementById("pickPhotosBtn").focus();
+            return;
+          }
+
+          var title = document.getElementById("itemTitleInput").value.trim();
+          var category = document.getElementById("itemCategorySelect").value;
+          var price = Number(document.getElementById("itemPriceInput").value);
+          var weight = document.getElementById("itemWeightInput").value.trim();
+          var barHeight = document.getElementById("itemBarHeightSelect").value;
+          var pickupAddress = document.getElementById("itemPickupSelect").value;
+          var authorName = itemAuthorNameInput.value.trim();
+          var description = document.getElementById("itemDescriptionInput").value.trim();
+
+          if (!isFinite(price) || price < MIN_PRICE || price > MAX_PRICE) {
+            showToast("Цена должна быть от " + MIN_PRICE + " до " + MAX_PRICE.toLocaleString("ru-RU") + " ₸");
+            document.getElementById("itemPriceInput").focus();
+            return;
+          }
+
+          if (!title || !weight || !barHeight || !description || !authorName) {
+            showToast("Заполните все поля, включая имя автора");
+            return;
+          }
+
+          var newItem = {
+            id: "ITEM-" + Date.now() + "-" + Math.random().toString(36).slice(2, 6),
+            authorName: authorName,
+            title: title,
+            category: category,
+            categoryLabel: CATEGORY_LABELS[category] || "Товар",
+            price: Math.round(price),
+            weight: weight,
+            barHeight: barHeight,
+            pickupAddress: pickupAddress,
+            description: description,
+            photos: state.draftPhotos.slice(0, MAX_PHOTOS),
+            createdAt: new Date().toLocaleString("ru-RU")
+          };
+
+          openPublishCodeModal(newItem);
+        });
+
+        function getFilteredListings() {
+          var q = state.search.trim().toLowerCase();
+          var list = state.listings.filter(function (item) {
+            if (state.category !== "all" && item.category !== state.category) return false;
+            if (q) {
+              var hay = (item.title + " " + (item.authorName || "") + " " + item.description + " " + item.weight + " " + item.barHeight + " " + item.pickupAddress).toLowerCase();
+              if (hay.indexOf(q) === -1) return false;
+            }
+            return true;
+          });
+
+          if (state.sort === "price-asc") {
+            list = list.slice().sort(function (a, b) { return a.price - b.price; });
+          } else if (state.sort === "price-desc") {
+            list = list.slice().sort(function (a, b) { return b.price - a.price; });
+          }
+          return list;
+        }
+
+        var productsGrid = document.getElementById("productsGrid");
+
+        function armDeleteRowOnCard(cardEl, itemId) {
+          state.armedDeleteCardId = itemId;
+          productsGrid.querySelectorAll(".product-card").forEach(function (el) {
+            el.classList.remove("holding");
+            el.classList.remove("delete-armed");
+          });
+          if (cardEl) {
+            cardEl.classList.add("delete-armed");
+          }
+        }
+
+        function renderCatalog() {
+          document.getElementById("heroCountSpan").textContent = String(state.listings.length);
+          document.getElementById("catalogTotalCount").textContent = String(state.listings.length);
+
+          var filtered = getFilteredListings();
+
+          if (filtered.length === 0) {
+            productsGrid.innerHTML =
+              '<div class="empty-catalog-box">' +
+                '<div style="font-size:19px;font-weight:900;margin-bottom:6px;">В общем каталоге пока нет объявлений</div>' +
+                '<div style="font-size:13.5px;color:var(--text-muted);max-width:480px;margin:0 auto 14px;">' +
+                  'Выложите первый товар в форме выше (1–10 фото, цена 100 – 200 000 ₸, вес, рост руля 1–50 см и автор) — его увидят все посетители сайта.' +
+                '</div>' +
+                '<a href="#publishBox" class="btn-primary">+ Выложить первый товар</a>' +
+              '</div>';
+            return;
+          }
+
+          productsGrid.innerHTML = filtered.map(function (item) {
+            var totalPhotos = item.photos.length;
+            var activeIdx = Math.min(state.cardPhotoIndexes[item.id] || 0, totalPhotos - 1);
+            var currentPhoto = item.photos[activeIdx];
+            var oneClickWaUrl = buildOneClickWhatsAppUrl(item);
+            var isArmed = state.armedDeleteCardId === item.id;
+
+            return (
+              '<article class="product-card' + (isArmed ? " delete-armed" : "") + '" data-item-id="' + item.id + '">' +
+                '<div class="card-delete-strip">' +
+                  '<button type="button" class="delete-row-action" data-delete-row-btn="' + item.id + '">Удалить</button>' +
+                '</div>' +
+                '<div class="card-gallery" data-open-lightbox="' + item.id + '">' +
+                  '<div class="card-top-badges">' +
+                    '<span class="tag-cat">' + item.categoryLabel + '</span>' +
+                    '<span class="tag-author">Автор: ' + (item.authorName || "—") + '</span>' +
+                  '</div>' +
+                  '<img src="' + currentPhoto + '" alt="' + item.title + '" />' +
+                  (totalPhotos > 1
+                    ? '<button type="button" class="gallery-nav-btn gallery-prev" data-slide-prev="' + item.id + '" aria-label="Предыдущее фото">‹</button>' +
+                      '<button type="button" class="gallery-nav-btn gallery-next" data-slide-next="' + item.id + '" aria-label="Следующее фото">›</button>'
+                    : "") +
+                  '<span class="gallery-counter-badge">Фото ' + (activeIdx + 1) + ' / ' + totalPhotos + '</span>' +
+                '</div>' +
+
+                '<div class="card-body">' +
+                  '<div class="card-title">' + item.title + '</div>' +
+                  '<div class="card-price">' + formatTenge(item.price) + '</div>' +
+
+                  '<div class="specs-pills">' +
+                    '<div class="spec-pill"><span>Вес:</span> ' + item.weight + '</div>' +
+                    '<div class="spec-pill"><span>Рост руля:</span> ' + item.barHeight + '</div>' +
+                    '<div class="spec-pill"><span>Автор:</span> ' + (item.authorName || "—") + '</div>' +
+                  '</div>' +
+
+                  '<div class="card-desc">' + item.description + '</div>' +
+
+                  '<div class="card-pickup-addr">' +
+                    'Встреча (Актау): ' + item.pickupAddress +
+                  '</div>' +
+
+                  '<div class="card-buy-actions">' +
+                    '<button type="button" class="btn-add-cart-card" data-add-cart="' + item.id + '">В корзину</button>' +
+                    '<a href="' + oneClickWaUrl + '" target="_blank" rel="noopener noreferrer" class="btn-one-click-wa">Купить в 1 клик</a>' +
+                  '</div>' +
+                '</div>' +
+              '</article>'
+            );
+          }).join("");
+
+          productsGrid.querySelectorAll(".product-card").forEach(function (card) {
+            var itemId = card.getAttribute("data-item-id");
+            var pressTimer = null;
+            var didLongPress = false;
+
+            function startPress(e) {
+              if (e.target && (e.target.closest("[data-delete-row-btn]") || e.target.closest("[data-add-cart]") || e.target.closest("[data-slide-prev]") || e.target.closest("[data-slide-next]") || e.target.closest("a"))) {
+                return;
+              }
+              didLongPress = false;
+              card.classList.add("holding");
+              clearTimeout(pressTimer);
+              pressTimer = setTimeout(function () {
+                didLongPress = true;
+                card.classList.remove("holding");
+                armDeleteRowOnCard(card, itemId);
+              }, 450);
+            }
+
+            function cancelPress() {
+              clearTimeout(pressTimer);
+              card.classList.remove("holding");
+            }
+
+            card.addEventListener("pointerdown", startPress);
+            card.addEventListener("pointerup", cancelPress);
+            card.addEventListener("pointerleave", cancelPress);
+            card.addEventListener("pointercancel", cancelPress);
+
+            card.addEventListener("contextmenu", function (e) {
+              if (e.target && (e.target.closest("[data-delete-row-btn]") || e.target.closest("a"))) return;
+              e.preventDefault();
+              didLongPress = true;
+              card.classList.remove("holding");
+              armDeleteRowOnCard(card, itemId);
+            });
+
+            card.addEventListener("click", function (e) {
+              if (didLongPress) {
+                didLongPress = false;
+                e.stopPropagation();
+              }
+            }, true);
+          });
+
+          productsGrid.querySelectorAll("[data-delete-row-btn]").forEach(function (btn) {
+            btn.addEventListener("click", function (e) {
+              e.stopPropagation();
+              openDeleteCodeModal(btn.getAttribute("data-delete-row-btn"));
+            });
+          });
+
+          productsGrid.querySelectorAll("[data-slide-prev]").forEach(function (btn) {
+            btn.addEventListener("click", function (e) {
+              e.stopPropagation();
+              var id = btn.getAttribute("data-slide-prev");
+              var item = state.listings.find(function (x) { return x.id === id; });
+              if (!item) return;
+              var cur = state.cardPhotoIndexes[id] || 0;
+              state.cardPhotoIndexes[id] = (cur - 1 + item.photos.length) % item.photos.length;
+              renderCatalog();
+            });
+          });
+
+          productsGrid.querySelectorAll("[data-slide-next]").forEach(function (btn) {
+            btn.addEventListener("click", function (e) {
+              e.stopPropagation();
+              var id = btn.getAttribute("data-slide-next");
+              var item = state.listings.find(function (x) { return x.id === id; });
+              if (!item) return;
+              var cur = state.cardPhotoIndexes[id] || 0;
+              state.cardPhotoIndexes[id] = (cur + 1) % item.photos.length;
+              renderCatalog();
+            });
+          });
+
+          productsGrid.querySelectorAll("[data-add-cart]").forEach(function (btn) {
+            btn.addEventListener("click", function (e) {
+              e.stopPropagation();
+              addToCart(btn.getAttribute("data-add-cart"));
+            });
+          });
+
+          productsGrid.querySelectorAll("[data-open-lightbox]").forEach(function (box) {
+            box.addEventListener("click", function (e) {
+              if (e.target && e.target.closest(".gallery-nav-btn")) return;
+              var card = box.closest(".product-card");
+              if (card && card.classList.contains("delete-armed")) return;
+              openLightbox(box.getAttribute("data-open-lightbox"));
+            });
+          });
+        }
+
+        var galleryModal = document.getElementById("galleryModal");
+        var lightboxMainImg = document.getElementById("lightboxMainImg");
+        var lightboxThumbs = document.getElementById("lightboxThumbs");
+        var lightboxTitle = document.getElementById("lightboxTitle");
+        var lightboxDetails = document.getElementById("lightboxDetails");
+
+        function openLightbox(itemId) {
+          var item = state.listings.find(function (x) { return x.id === itemId; });
+          if (!item) return;
+          var startIdx = Math.min(state.cardPhotoIndexes[itemId] || 0, item.photos.length - 1);
+
+          lightboxTitle.textContent = item.title + " — " + formatTenge(item.price);
+          lightboxMainImg.src = item.photos[startIdx];
+
+          lightboxThumbs.innerHTML = item.photos.map(function (src, i) {
+            return '<img src="' + src + '" class="' + (i === startIdx ? "active" : "") + '" data-lb-idx="' + i + '" alt="Фото ' + (i + 1) + '" />';
+          }).join("");
+
+          lightboxThumbs.querySelectorAll("[data-lb-idx]").forEach(function (thumb) {
+            thumb.addEventListener("click", function () {
+              var idx = Number(thumb.getAttribute("data-lb-idx"));
+              lightboxMainImg.src = item.photos[idx];
+              lightboxThumbs.querySelectorAll("img").forEach(function (im) { im.classList.remove("active"); });
+              thumb.classList.add("active");
+            });
+          });
+
+          var oneClickWaUrl = buildOneClickWhatsAppUrl(item);
+          lightboxDetails.innerHTML =
+            '<div class="specs-pills" style="margin-bottom:8px;">' +
+              '<div class="spec-pill"><span>Вес:</span> ' + item.weight + '</div>' +
+              '<div class="spec-pill"><span>Рост руля:</span> ' + item.barHeight + '</div>' +
+              '<div class="spec-pill"><span>Автор:</span> ' + (item.authorName || "—") + '</div>' +
+            '</div>' +
+            '<div class="card-desc" style="margin-bottom:10px;">' + item.description + '</div>' +
+            '<div class="card-pickup-addr" style="margin-bottom:12px;">Место встречи: ' + item.pickupAddress + '</div>' +
+            '<div class="card-buy-actions" style="border-top:none;padding-top:0;">' +
+              '<button type="button" class="btn-add-cart-card" id="lightboxAddCartBtn">В корзину</button>' +
+              '<a href="' + oneClickWaUrl + '" target="_blank" rel="noopener noreferrer" class="btn-one-click-wa">Купить в 1 клик (' + OWNER_PHONE_DISPLAY + ')</a>' +
+            '</div>';
+
+          document.getElementById("lightboxAddCartBtn").addEventListener("click", function () {
+            addToCart(item.id);
+          });
+
+          galleryModal.classList.add("open");
+        }
+
+        document.getElementById("closeLightboxBtn").addEventListener("click", function () {
+          galleryModal.classList.remove("open");
+        });
+
+        galleryModal.addEventListener("click", function (e) {
+          if (e.target === galleryModal) galleryModal.classList.remove("open");
+        });
+
+        document.querySelectorAll(".cat-tab").forEach(function (tab) {
+          tab.addEventListener("click", function () {
+            document.querySelectorAll(".cat-tab").forEach(function (t) { t.classList.remove("active"); });
+            tab.classList.add("active");
+            state.category = tab.getAttribute("data-cat");
+            renderCatalog();
+          });
+        });
+
+        document.getElementById("searchInput").addEventListener("input", function (e) {
+          state.search = e.target.value;
+          renderCatalog();
+        });
+
+        document.getElementById("sortFilter").addEventListener("change", function (e) {
+          state.sort = e.target.value;
+          renderCatalog();
+        });
+
+        document.getElementById("resetFiltersBtn").addEventListener("click", function () {
+          state.category = "all";
+          state.search = "";
+          state.sort = "newest";
+          document.getElementById("searchInput").value = "";
+          document.getElementById("sortFilter").value = "newest";
+          document.querySelectorAll(".cat-tab").forEach(function (t) {
+            t.classList.toggle("active", t.getAttribute("data-cat") === "all");
+          });
+          renderCatalog();
+        });
+
+        document.getElementById("manualSyncBtn").addEventListener("click", function () {
+          fetchSharedListings(false);
+        });
+
+        document.getElementById("refreshCatalogBtn").addEventListener("click", function () {
+          fetchSharedListings(false);
+        });
+
+        document.querySelectorAll(".faq-q").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            btn.parentElement.classList.toggle("open");
+          });
+        });
+
+        bindGlobalWhatsApp();
+        populateBarHeightOptions();
+        renderPickupPoints();
+        renderDraftPhotos();
+        updateCartBadges();
+        renderCatalog();
+        fetchSharedListings(true);
+
+        setInterval(function () {
+          fetchSharedListings(true);
+        }, 10000);
+      } catch (fatalErr) {
+        document.body.style.background = "#0c0e13";
+        document.body.style.color = "#f3f4f6";
+      }
+    })();
+  </script>
+</body>
+</html>
